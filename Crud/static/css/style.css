@@ -1,0 +1,37 @@
+a {
+  /* Estructura y Caja */
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 5px;
+  
+  /* Estilo del Botón */
+  background-color: #007bff;
+  color: #ffffff;
+  border-radius: 6px;
+  
+  /* Tipografía */
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  text-align: center;
+  
+  /* Efectos y Transición */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Efecto al pasar el mouse */
+a:hover {
+  background-color: #0056b3;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Efecto al hacer clic */
+a:active {
+  background-color: #004085;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: translateY(0);
+}
